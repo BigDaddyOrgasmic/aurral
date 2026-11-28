@@ -250,3 +250,5 @@ jobs:
               exit 1
             fi
           done
+
+# Fork: keep the workflow registered so fork PRs can build a preview image.
